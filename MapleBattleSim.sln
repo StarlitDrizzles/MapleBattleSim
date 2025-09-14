@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MapleBattleSim", "MapleBattleSim\MapleBattleSim.csproj", "{1CFAE68A-6005-4588-B861-6E2FF37479D2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MapleBattleSim.Tests", "MapleBattleSim.Tests\MapleBattleSim.Tests.csproj", "{3624EBD8-0A86-6803-C172-91C6E8981321}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{C33976BB-38CA-4F5C-A9A0-3A2520FCB1D0}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		.gitignore = .gitignore
+		Directory.Build.props = Directory.Build.props
+		Directory.Build.targets = Directory.Build.targets
+		Directory.Packages.props = Directory.Packages.props
+		global.json = global.json
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MapleBattleSim.Lib", "MapleBattleSim.Lib\MapleBattleSim.Lib.csproj", "{7B99E05E-BDC0-4FDA-A1EF-9E168A701973}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1CFAE68A-6005-4588-B861-6E2FF37479D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CFAE68A-6005-4588-B861-6E2FF37479D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CFAE68A-6005-4588-B861-6E2FF37479D2}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{1CFAE68A-6005-4588-B861-6E2FF37479D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CFAE68A-6005-4588-B861-6E2FF37479D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CFAE68A-6005-4588-B861-6E2FF37479D2}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{3624EBD8-0A86-6803-C172-91C6E8981321}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3624EBD8-0A86-6803-C172-91C6E8981321}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3624EBD8-0A86-6803-C172-91C6E8981321}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{3624EBD8-0A86-6803-C172-91C6E8981321}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3624EBD8-0A86-6803-C172-91C6E8981321}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3624EBD8-0A86-6803-C172-91C6E8981321}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{7B99E05E-BDC0-4FDA-A1EF-9E168A701973}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B99E05E-BDC0-4FDA-A1EF-9E168A701973}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B99E05E-BDC0-4FDA-A1EF-9E168A701973}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B99E05E-BDC0-4FDA-A1EF-9E168A701973}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3624EBD8-0A86-6803-C172-91C6E8981321} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AC3D7F8A-6ABF-49F1-920F-B27DBFB81D2F}
+	EndGlobalSection
+EndGlobal

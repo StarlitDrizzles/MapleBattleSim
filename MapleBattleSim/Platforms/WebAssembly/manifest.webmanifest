@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "MapleBattleSim",
+  "display": "standalone",
+  "name": "MapleBattleSim",
+  "short_name": "MapleBattleSim",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
